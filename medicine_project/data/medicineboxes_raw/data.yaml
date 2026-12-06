@@ -1,0 +1,52 @@
+names:
+- aferin
+- aljil
+- apodonorm5mg
+- apodorm5mg
+- apranax
+- arveles
+- aspirin
+- betasalic
+- box
+- buprefarm5ug_hour
+- dikloron
+- dolcontin10mg
+- dolcontin5mg
+- dolorex
+- fentanyl50ug_ml
+- hametanKrem
+- hametanMerhem
+- ibucoldC
+- imovane7-5mg
+- levopidon25mg
+- majezik
+- majezikmajezik
+- metadon_hydrochlorid40mg
+- metpamid
+- midazolam5mg_ml
+- morfin10mg
+- nexium
+- nobligan_retard200mg
+- oxycontin10mg
+- oxycontin15mg
+- oxycontin5mg
+- oxynorm10mg
+- parol
+- silverdin
+- sobril25mg
+- terbisil
+- travazol
+- ultiva5mg
+- unisom
+- valium5mg
+- xanor2mg
+nc: 41
+roboflow:
+  license: CC BY 4.0
+  project: medicineboxes
+  url: https://universe.roboflow.com/fernando-vela-rdnuo/medicineboxes/dataset/1
+  version: 1
+  workspace: fernando-vela-rdnuo
+test: ../test/images
+train: ../train/images
+val: ../valid/images
