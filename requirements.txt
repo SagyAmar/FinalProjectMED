@@ -1,0 +1,10 @@
+streamlit
+numpy
+pandas
+opencv-python-headless
+Pillow
+requests
+ultralytics
+torch
+torchvision
+scikit-learn
